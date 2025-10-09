@@ -34,5 +34,10 @@ partial class Form1
         this.Text = "Form1";
     }
 
+    private void Calculator() {
+        
+
+    }
+
     #endregion
 }
